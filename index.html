@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon Dossier AMC — Guide de Terminale</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#accueil" class="brand">
+        <span class="brand-badge">AMC</span>
+        <span>Mon Dossier Terminale</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#criteres">3 critères</a>
+        <a href="#sujets">Pistes de sujets</a>
+        <a href="#problematique">Problématique</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="accueil" class="hero">
+      <div class="container">
+        <p class="hero-tag">Anglais, monde contemporain • Terminale</p>
+        <h1 id="site-title">Mon Dossier AMC — Terminale</h1>
+        <p id="site-subtitle" class="hero-subtitle">
+          Trouver un bon sujet d’actualité, le relier au programme et préparer son dossier personnel en Anglais, monde contemporain.
+        </p>
+        <div class="hero-actions">
+          <a href="#sujets" class="btn btn-primary">Explorer les pistes de sujets</a>
+          <a href="#checklist" class="btn btn-secondary">Vérifier mon sujet</a>
+        </div>
+        <p class="hero-meta">Repères et exemples d’actualité consultés au <span id="updated-at">3 décembre 2026</span>.</p>
+      </div>
+    </section>
+
+    <!-- 3 critères -->
+    <section id="criteres" class="section">
+      <div class="container">
+        <h2>Un bon sujet, ce n’est pas seulement un sujet « qui fait le buzz »</h2>
+        <p class="section-lead">
+          En AMC, l’actualité est un point de départ pour comprendre les sociétés anglophones. Un sujet solide répond à trois critères :
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-num">1</div>
+            <h3>Il concerne le monde anglophone</h3>
+            <p>États-Unis, Royaume-Uni, Irlande, Inde, Australie, Canada, Nouvelle-Zélande, Afrique du Sud… ou leurs relations avec le reste du monde.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">2</div>
+            <h3>Il pose une question discutable</h3>
+            <p>Au lieu de réciter des faits, tu expliques une tension, compares des réponses ou évalues un effet (<em>To what extent…?</em>, <em>How…?</em>, <em>Should…?</em>).</p>
+          </article>
+          <article class="card">
+            <div class="card-num">3</div>
+            <h3>Il se rattache à un axe officiel</h3>
+            <p>Ce lien t’aide à délimiter ton sujet, à trouver des notions utiles et à construire un plan solide pour ton dossier ou ton Grand Oral.</p>
+          </article>
+        </div>
+        <div class="tip-box">
+          <strong>Astuce :</strong> pars d’un article, d’un reportage ou d’une décision récente, puis demande-toi : <em>« Quel débat plus large révèle-t-il ? »</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explorateur de sujets -->
+    <section id="sujets" class="section section-alt">
+      <div class="container">
+        <h2>Explorer les thématiques et pistes de sujets</h2>
+        <p class="section-lead">
+          Filtre par thématique ou cherche un pays / mot-clé pour trouver une idée adaptée à ton dossier.
+        </p>
+
+        <div class="filters">
+          <div id="theme-tabs" class="tabs" role="tablist" aria-label="Filtrer par thématique">
+            <button class="tab active" data-theme="all" role="tab" aria-selected="true">Toutes les thématiques</button>
+          </div>
+          <div class="search-wrap">
+            <label for="search-input" class="sr-only">Rechercher un sujet, un pays ou un mot-clé</label>
+            <input id="search-input" type="search" placeholder="Rechercher (ex : Inde, IA, logement, climate)..." />
+          </div>
+        </div>
+
+        <div id="subjects-container" class="subjects-container">
+          <p class="loading">Chargement des pistes de sujets...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transformer une idée en problématique -->
+    <section id="problematique" class="section">
+      <div class="container">
+        <h2>Transformer une idée en problématique</h2>
+        <p class="section-lead">
+          Une bonne problématique est <strong>délimitée</strong>, <strong>ouverte</strong> (elle appelle une réponse nuancée) et <strong>documentable</strong>.
+        </p>
+
+        <div class="compare-grid">
+          <div class="compare-card bad">
+            <span class="badge badge-bad">Trop large</span>
+            <p>« L’intelligence artificielle dans le monde »</p>
+          </div>
+          <div class="compare-card good">
+            <span class="badge badge-good">Mieux délimité</span>
+            <p>« How should the UK regulate AI-generated content while protecting freedom of expression? »</p>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          <div class="mini-card">
+            <h3>Un lieu</h3>
+            <p>Un pays, une ville, une région, ou deux cas comparés.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Un enjeu</h3>
+            <p>Droits, inégalités, influence, transition écologique…</p>
+          </div>
+          <div class="mini-card">
+            <h3>Une période</h3>
+            <p>Une décision récente, un projet de loi, une élection, une crise.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Un angle</h3>
+            <p>Causes, effets, efficacité, conflit entre deux objectifs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklist interactive -->
+    <section id="checklist" class="section section-alt">
+      <div class="container">
+        <div class="checklist-header">
+          <div>
+            <h2>Checklist de validation avant de te lancer</h2>
+            <p class="section-lead">Coche chaque critère pour vérifier si ton sujet est prêt. Ta progression est sauvegardée automatiquement sur cet appareil.</p>
+          </div>
+          <div class="progress-box">
+            <span id="checklist-count">0 / 9</span>
+            <button id="reset-checklist" class="btn-link" type="button">Réinitialiser</button>
+          </div>
+        </div>
+
+        <div id="checklist-container" class="checklist-grid">
+          <p class="loading">Chargement de la checklist...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sources -->
+    <section id="sources" class="section">
+      <div class="container">
+        <h2>Où chercher et comment vérifier ?</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Privilégier des sources fiables en anglais</h3>
+            <p>Médias reconnus (Reuters, BBC, CBC, ABC Australia, NPR), sites institutionnels (parlements, administrations, organismes statistiques), universités et rapports d’organisations identifiées.</p>
+          </div>
+          <div class="card">
+            <h3>Construire un dossier équilibré</h3>
+            <p>Garde une petite sélection complémentaire : un article de presse, une source institutionnelle ou statistique, et si possible le point de vue d’une personne ou d’un groupe directement concerné.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Guide d’aide au choix de sujet en Terminale AMC • Les questions d’actualité sont des pistes de recherche, non des sujets imposés par le programme.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
