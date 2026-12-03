@@ -93,9 +93,11 @@ body {
   text-decoration: none;
   font-size: 0.95rem;
   font-weight: 500;
+  transition: color 0.15s ease;
 }
 
-.nav a:hover {
+.nav a:hover,
+.nav a.active {
   color: var(--primary);
 }
 
