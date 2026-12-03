@@ -1,0 +1,416 @@
+{
+  "site": {
+    "title": "Mon Dossier AMC — Terminale",
+    "subtitle": "Trouver un bon sujet d’actualité, le relier au programme et préparer son dossier personnel en Anglais, monde contemporain.",
+    "updatedAt": "3 décembre 2026"
+  },
+  "thematiques": [
+    {
+      "id": "faire-societe",
+      "numero": 1,
+      "titre": "Faire société",
+      "description": "Examiner comment des sociétés diverses construisent du commun, organisent les libertés et font face aux inégalités. Les expériences et les politiques varient d’un pays anglophone à l’autre.",
+      "axes": [
+        {
+          "id": "unite-pluralite",
+          "numero": 1,
+          "titre": "Unité et pluralité",
+          "enClair": "Qu’est-ce qui rassemble une société, et comment fait-elle une place aux différences de langue, d’accent, de culture, de religion, d’origine ou de mode de vie ? Une même langue peut rapprocher, mais aussi coexister avec des langues et identités régionales ou autochtones.",
+          "sujets": [
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Accents et identité",
+              "question": "How have regional accents become more visible in British media, and what does this say about national identity?",
+              "conseil": "On peut comparer la représentation des accents à la question des langues du pays de Galles et de l’Écosse."
+            },
+            {
+              "pays": "Inde",
+              "theme": "Langue commune, langues multiples",
+              "question": "Does the use of English help unite India, or does it reproduce social divisions?",
+              "conseil": "Examiner l’anglais comme langue de communication et d’administration, sans oublier la diversité linguistique du pays."
+            },
+            {
+              "pays": "Australie",
+              "theme": "Transmission des langues autochtones",
+              "question": "Can schools help revive Indigenous languages while respecting community leadership?",
+              "conseil": "Un exemple récent de couverture canadienne sur des langues et cultures autochtones est disponible chez CBC Indigenous.",
+              "lien": "https://www.cbc.ca/lite/news/indigenous",
+              "lienLabel": "CBC Indigenous"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Langues et appartenance",
+              "question": "What does the place of Spanish in the United States reveal about debates over belonging and national identity?",
+              "conseil": "Analyse les débats locaux ou nationaux sur le bilinguisme, l’école ou les services publics."
+            }
+          ]
+        },
+        {
+          "id": "libertes",
+          "numero": 2,
+          "titre": "Libertés publiques et libertés individuelles",
+          "enClair": "Comment protéger la liberté d’expression, de conscience, d’association, de la presse ou les droits politiques, tout en conciliant ces libertés avec la loi, la sécurité et les droits d’autrui ? Cet axe concerne aussi la citoyenneté, les droits des peuples autochtones et le rôle des institutions.",
+          "sujets": [
+            {
+              "pays": "États-Unis",
+              "theme": "Libertés et religion à l’école",
+              "question": "How should the US balance religious expression and the separation of church and state in public schools?",
+              "conseil": "L’actualité judiciaire récente donne des cas concrets à suivre dans la rubrique United States de Reuters.",
+              "lien": "https://www.reuters.com/world/us/",
+              "lienLabel": "Reuters — United States"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Immigration et droits",
+              "question": "To what extent should courts limit the government’s power to detain or deport migrants?",
+              "conseil": "Appuie-toi sur le suivi de la Cour suprême et distingue les propositions politiques des décisions de justice."
+            },
+            {
+              "pays": "Canada",
+              "theme": "Droits et conditions de vie des Premières Nations",
+              "question": "Can long-term investment in housing and infrastructure advance Indigenous self-determination?",
+              "conseil": "Le communiqué officiel canadien présente les investissements annoncés dans le Budget 2026 pour le logement et les services autochtones.",
+              "lien": "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2026/11/minister-alty-highlights-budget-2026-investments-in-indigenous-housing-prosperity.html",
+              "lienLabel": "Canada.ca — Budget 2026"
+            },
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Cybermenaces et libertés",
+              "question": "How can a democracy protect public services from cyberattacks without weakening privacy and civil liberties?",
+              "conseil": "La mise en garde du Premier ministre britannique sur les risques de l’IA est rapportée par l’AFP.",
+              "lien": "https://www.afp.com/en/world-ai-tipping-point-uk-pm-warns",
+              "lienLabel": "AFP — UK PM warns on AI"
+            }
+          ]
+        },
+        {
+          "id": "egalites-inegalites",
+          "numero": 3,
+          "titre": "Égalités et inégalités",
+          "enClair": "Les droits sont-ils réellement accessibles à toutes et à tous ? On peut comparer l’accès au logement, aux soins, à l’éducation et à l’emploi, étudier les discriminations ou analyser les politiques qui cherchent à corriger les écarts.",
+          "sujets": [
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Sans-abrisme",
+              "question": "Are housing support and public services enough to reduce rough sleeping in the UK?",
+              "conseil": "Le Parlement britannique suit notamment l’engagement gouvernemental sur l’hébergement des personnes à la rue.",
+              "lien": "https://www.parliament.uk/business/commons/",
+              "lienLabel": "UK Parliament"
+            },
+            {
+              "pays": "Canada",
+              "theme": "Logement autochtone",
+              "question": "How effective can public investment be in reducing the housing gap in First Nations communities?",
+              "conseil": "Le communiqué de Canada.ca permet de confronter objectifs annoncés et questions de mise en œuvre.",
+              "lien": "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2026/11/minister-alty-highlights-budget-2026-investments-in-indigenous-housing-prosperity.html",
+              "lienLabel": "Canada.ca"
+            },
+            {
+              "pays": "Australie",
+              "theme": "Accès à l’électricité",
+              "question": "Should access to electricity be treated as an essential social right in remote Indigenous communities?",
+              "conseil": "Le National Indigenous Times présente les débats sur les coupures et les solutions énergétiques locales.",
+              "lien": "https://nit.com.au/posts/news",
+              "lienLabel": "National Indigenous Times"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Égalité des chances à l’université",
+              "question": "Does access to higher education still depend too much on family income and social background?",
+              "conseil": "Compare frais, bourses, établissements publics et privés, avec des données plutôt qu’une seule anecdote."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environnements-mutation",
+      "numero": 2,
+      "titre": "Environnements en mutation",
+      "description": "Mettre en regard les territoires, les ressources, les villes et les réponses aux changements environnementaux, en étudiant les choix collectifs et leurs conséquences sociales.",
+      "axes": [
+        {
+          "id": "frontiere-espace",
+          "numero": 1,
+          "titre": "Frontière et espace",
+          "enClair": "Comment les sociétés anglophones occupent-elles, traversent-elles et imaginent-elles leurs territoires ? Les frontières peuvent séparer ou relier ; les migrations, les transports, le tourisme et l’idée de conquête soulèvent des enjeux politiques, économiques et environnementaux.",
+          "sujets": [
+            {
+              "pays": "États-Unis",
+              "theme": "Frontière avec le Mexique",
+              "question": "Does the US–Mexico border function more as a barrier or as a zone of exchange?",
+              "conseil": "Délimite une région et une question (mobilité, commerce, familles ou politique migratoire) au lieu de traiter « l’immigration » en général."
+            },
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Migrations et besoins économiques",
+              "question": "How does lower net migration affect the UK’s economy and public debate?",
+              "conseil": "Reuters rapporte la baisse des migrations nettes annuelles et les débats qu’elle suscite.",
+              "lien": "https://www.reuters.com/world/uk/uk-annual-net-migration-drops-77000-year-june-2026-2026-11-26/",
+              "lienLabel": "Reuters — UK migration"
+            },
+            {
+              "pays": "Australie",
+              "theme": "Espaces vastes, chaleur et déplacements",
+              "question": "How can remote communities remain connected and safe during extreme heat?",
+              "conseil": "Une vague de chaleur dans le sud de l’Australie est signalée le 3 décembre par Weathernews.",
+              "lien": "https://weathernews.com/news/en/india/",
+              "lienLabel": "Weathernews"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Conquête spatiale",
+              "question": "Is the idea of Mars as a “New Frontier” a scientific project, an economic opportunity or a national myth?",
+              "conseil": "Tu peux confronter discours, coûts, usages civils et militaires de l’espace."
+            }
+          ]
+        },
+        {
+          "id": "transition-ecologique",
+          "numero": 2,
+          "titre": "De la protection de la nature à la transition écologique",
+          "enClair": "Comment passer de la protection de paysages et d’espèces à la transformation des modes de production et de consommation ? L’axe met en tension préservation, intérêts économiques, savoirs autochtones, politiques publiques et transition énergétique.",
+          "sujets": [
+            {
+              "pays": "Australie",
+              "theme": "Canicule et transition énergétique",
+              "question": "Can renewable energy make Australia more resilient to extreme heat?",
+              "conseil": "La presse spécialisée rapporte le démarrage à pleine capacité d’un grand parc éolien australien le 3 décembre.",
+              "lien": "https://reneweconomy.com.au/",
+              "lienLabel": "Renew Economy"
+            },
+            {
+              "pays": "Inde",
+              "theme": "Pollution de l’air à Delhi",
+              "question": "Why is it so difficult to improve air quality in Delhi, and who should act?",
+              "conseil": "Complète l’article d’actualité avec des données officielles et une deuxième source indépendante.",
+              "lien": "https://www.nglobenews.com/fr/article/delhi-fog-pollution-aqi-very-poor-cold-wave-2026-12-03/",
+              "lienLabel": "N Globe — 3 déc. 2026"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Environnement et développement",
+              "question": "Should faster energy and infrastructure projects take priority over environmental review?",
+              "conseil": "Les changements de règles d’autorisation peuvent être étudiés en lien avec la transition, l’emploi et les effets locaux."
+            },
+            {
+              "pays": "Australie & Monde",
+              "theme": "Négociations climatiques",
+              "question": "What can international climate agreements achieve when countries disagree on the pace of transition?",
+              "conseil": "Weathernews résume les résultats et désaccords de la COP31 (présidée par l’Australie).",
+              "lien": "https://weathernews.com/news/en/india/",
+              "lienLabel": "Weathernews — COP31"
+            }
+          ]
+        },
+        {
+          "id": "repenser-la-ville",
+          "numero": 3,
+          "titre": "Repenser la ville",
+          "enClair": "Comment rendre les villes plus habitables, accessibles et durables ? Logement, transports, pollution, espaces verts, ségrégation, gentrification et participation des habitants sont autant de portes d’entrée.",
+          "sujets": [
+            {
+              "pays": "Inde",
+              "theme": "Delhi et qualité de vie",
+              "question": "Can urban policy protect public health from severe air pollution in Delhi?",
+              "conseil": "Compare les mesures de circulation, de chauffage, d’industrie ou de surveillance de l’air et leurs limites.",
+              "lien": "https://www.nglobenews.com/fr/article/delhi-fog-pollution-aqi-very-poor-cold-wave-2026-12-03/",
+              "lienLabel": "N Globe — 3 déc. 2026"
+            },
+            {
+              "pays": "Canada",
+              "theme": "Crise du logement et sans-abrisme",
+              "question": "Which policies can make housing more affordable in Canadian cities?",
+              "conseil": "Utilise aussi des sources anglophones canadiennes pour compléter les articles francophones.",
+              "lien": "https://www.lemonde.fr/canada/",
+              "lienLabel": "Le Monde — Canada"
+            },
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Hébergement d’urgence",
+              "question": "Can local housing support prevent people from sleeping rough in London and other UK cities?",
+              "conseil": "Suis l’enquête parlementaire sur le sans-abrisme et les droits humains.",
+              "lien": "https://www.parliament.uk/business/commons/",
+              "lienLabel": "UK Parliament"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Chaleur et inégalités urbaines",
+              "question": "Are cities protecting all residents equally from extreme heat?",
+              "conseil": "Compare deux quartiers d’une même ville : arbres, logements climatisés, transports et accès aux lieux frais."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relation-au-monde",
+      "numero": 3,
+      "titre": "Relation au monde",
+      "description": "Étudier la place des pays anglophones dans les relations internationales : un réseau de pays aux intérêts parfois convergents, parfois concurrents.",
+      "axes": [
+        {
+          "id": "puissance-influence",
+          "numero": 1,
+          "titre": "Puissance et influence",
+          "enClair": "Par quels moyens un pays pèse-t-il sur les autres ? Hard power (militaire, économique, diplomatique) et soft power (culturel, médiatique, universitaire, technologique). Il faut distinguer la puissance réelle de l’image projetée.",
+          "sujets": [
+            {
+              "pays": "Inde",
+              "theme": "Diplomatie de l’IA",
+              "question": "Can India shape global rules on artificial intelligence, not just adopt other countries’ technology?",
+              "conseil": "Confronte le communiqué officiel sur l’India AI Impact Summit 2026 à des analyses indépendantes.",
+              "lien": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2234343&lang=1&reg=3",
+              "lienLabel": "PIB India — AI Summit"
+            },
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Sécurité de l’IA",
+              "question": "Can the UK become an international leader in AI safety while keeping innovation competitive?",
+              "conseil": "L’article AFP rend compte de l’appel du gouvernement à une coordination internationale.",
+              "lien": "https://www.afp.com/en/world-ai-tipping-point-uk-pm-warns",
+              "lienLabel": "AFP — AI Safety"
+            },
+            {
+              "pays": "Royaume-Uni & États-Unis",
+              "theme": "Médias et influence",
+              "question": "How do English-language media shape international perceptions of a conflict or election?",
+              "conseil": "Compare deux médias, leurs choix de cadrage, leurs sources et leurs publics."
+            },
+            {
+              "pays": "Commonwealth",
+              "theme": "Diplomatie et commerce",
+              "question": "Does the Commonwealth still give the UK and its members meaningful influence?",
+              "conseil": "Le site officiel du Commonwealth présente les priorités de coopération et les actualités du réseau.",
+              "lien": "https://thecommonwealth.org/",
+              "lienLabel": "The Commonwealth"
+            }
+          ]
+        },
+        {
+          "id": "rivalites-interdependances",
+          "numero": 2,
+          "titre": "Rivalités et interdépendances",
+          "enClair": "Les pays se font concurrence, mais dépendent aussi les uns des autres pour le commerce, l’énergie, la technologie, la sécurité et les défis mondiaux. Cherche les rapports de force et les contre-pouvoirs.",
+          "sujets": [
+            {
+              "pays": "États-Unis & Chine",
+              "theme": "Technologie et commerce",
+              "question": "Can the US and China compete in artificial intelligence while remaining economically interdependent?",
+              "conseil": "Examine ce que l’accord de dialogue sur l’IA et les réductions tarifaires changent, et ce qu’ils ne règlent pas.",
+              "lien": "https://www.reuters.com/?page=1",
+              "lienLabel": "Reuters"
+            },
+            {
+              "pays": "Royaume-Uni & UE",
+              "theme": "Relations après le Brexit",
+              "question": "Can closer UK–EU cooperation coexist with the UK’s demand for political autonomy?",
+              "conseil": "Les sujets de commerce, mobilité des jeunes et coopération climatique sont suivis dans la rubrique Royaume-Uni de Reuters.",
+              "lien": "https://www.reuters.com/world/uk/",
+              "lienLabel": "Reuters — UK"
+            },
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Migrations et économie",
+              "question": "Can tighter migration rules meet political demands without worsening labour shortages?",
+              "conseil": "Distingue corrélation et causalité à partir des données de migration nette.",
+              "lien": "https://www.reuters.com/world/uk/uk-annual-net-migration-drops-77000-year-june-2026-2026-11-26/",
+              "lienLabel": "Reuters — Migration"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Pouvoir fédéral et États fédérés",
+              "question": "How do state governments and federal institutions shape US policy on climate or technology?",
+              "conseil": "Une comparaison entre deux États peut montrer les contre-pouvoirs et les intérêts régionaux."
+            }
+          ]
+        },
+        {
+          "id": "heritage-commun-diversite",
+          "numero": 3,
+          "titre": "Héritage commun et diversité",
+          "enClair": "L’histoire impériale et la circulation de l’anglais ont laissé des institutions et des références communes, mais chaque société les a transformées. L’axe invite à étudier les appropriations, les héritages coloniaux et les mémoires.",
+          "sujets": [
+            {
+              "pays": "Commonwealth",
+              "theme": "Mémoire de l’esclavage",
+              "question": "Can the Commonwealth address the legacy of slavery while preserving a cooperative relationship among its members?",
+              "conseil": "Compare plusieurs points de vue de pays membres sur les réparations et le climat.",
+              "lien": "https://www.tbsnews.net/tags/keir-starmer?page=5",
+              "lienLabel": "The Business Standard"
+            },
+            {
+              "pays": "Australie",
+              "theme": "Langues et héritage colonial",
+              "question": "How can Indigenous communities preserve and teach their languages in a post-colonial society?",
+              "conseil": "Compare avec les enjeux autochtones au Canada (CBC Indigenous) sans confondre les contextes.",
+              "lien": "https://www.cbc.ca/lite/news/indigenous",
+              "lienLabel": "CBC Indigenous"
+            },
+            {
+              "pays": "Inde",
+              "theme": "Anglais et héritage impérial",
+              "question": "Is English in India mainly a colonial legacy, a practical resource, or both?",
+              "conseil": "Étudie les usages de l’anglais dans l’éducation, l’administration et les échanges internationaux, ainsi que les langues régionales."
+            },
+            {
+              "pays": "Australie & Royaume-Uni",
+              "theme": "Références communes, identités distinctes",
+              "question": "How have shared institutions and traditions been adapted to local identities?",
+              "conseil": "Choisis un exemple concret (monarchie, sport, institutions ou commémoration).",
+              "lien": "https://thecommonwealth.org/",
+              "lienLabel": "The Commonwealth"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "id": "lien-amc",
+      "titre": "Lien AMC",
+      "texte": "Puis-je nommer un pays ou un enjeu du monde anglophone et l’un des neuf axes officiels concernés ?"
+    },
+    {
+      "id": "sujet-precis",
+      "titre": "Sujet précis",
+      "texte": "Ai-je limité le sujet à un enjeu, un terrain et une période raisonnables pour le temps disponible ?"
+    },
+    {
+      "id": "problematique",
+      "titre": "Problématique",
+      "texte": "Ma question demande-t-elle une explication, une comparaison ou une évaluation plutôt qu’un simple exposé descriptif ?"
+    },
+    {
+      "id": "sources-anglais",
+      "titre": "Sources en anglais",
+      "texte": "Ai-je trouvé au moins deux sources fiables en anglais, de types différents (média reconnu, document public, rapport, données) ?"
+    },
+    {
+      "id": "recoupement",
+      "titre": "Recoupement",
+      "texte": "Les faits importants sont-ils confirmés par une autre source indépendante ? Les chiffres ont-ils une date et une méthode ?"
+    },
+    {
+      "id": "pluralite",
+      "titre": "Pluralité des points de vue",
+      "texte": "Ai-je repéré les acteurs concernés et au moins deux positions ou interprétations ?"
+    },
+    {
+      "id": "actualite-contexte",
+      "titre": "Actualité et contexte",
+      "texte": "Puis-je expliquer ce qui est nouveau, mais aussi donner les repères historiques ou institutionnels nécessaires ?"
+    },
+    {
+      "id": "faisabilite-orale",
+      "titre": "Faisabilité orale",
+      "texte": "Puis-je résumer l’enjeu en une phrase, expliquer les mots-clés en anglais et défendre une réponse nuancée ?"
+    },
+    {
+      "id": "sources-tracables",
+      "titre": "Sources traçables",
+      "texte": "Ai-je noté auteur, titre, média/organisme, date et lien, et distingué les faits, les commentaires et les opinions ?"
+    }
+  ]
+}
