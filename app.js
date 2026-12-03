@@ -5,6 +5,8 @@ let activeTheme = "all";
 let searchQuery = "";
 
 async function init() {
+  initScrollSpy();
+
   try {
     const response = await fetch("data/sujets.json");
     if (!response.ok) {
@@ -22,6 +24,44 @@ async function init() {
     document.getElementById("subjects-container").innerHTML =
       "<p>Erreur lors du chargement des sujets. Vérifie que <code>data/sujets.json</code> est bien présent.</p>";
   }
+}
+
+function initScrollSpy() {
+  const navLinks = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
+  if (!navLinks.length) return;
+
+  const sections = navLinks
+    .map((link) => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+  const setActiveLink = (id) => {
+    navLinks.forEach((link) => {
+      link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+    });
+  };
+
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      const id = link.getAttribute("href").slice(1);
+      setActiveLink(id);
+    });
+  });
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          setActiveLink(entry.target.id);
+        }
+      });
+    },
+    {
+      rootMargin: "-25% 0px -60% 0px",
+      threshold: 0,
+    }
+  );
+
+  sections.forEach((section) => observer.observe(section));
 }
 
 function renderSiteMeta() {
