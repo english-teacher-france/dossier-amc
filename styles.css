@@ -517,7 +517,11 @@ body {
 @media (max-width: 640px) {
   .topbar-inner {
     flex-direction: column;
-    padding: 10px 0;
+    padding: 10px 20px;
+  }
+  .nav {
+    justify-content: center;
+    gap: 10px 16px;
   }
   .search-wrap,
   .search-wrap input {
