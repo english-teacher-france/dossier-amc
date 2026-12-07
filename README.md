@@ -9,14 +9,14 @@ Site web statique à destination des lycéens de Terminale suivant la spécialit
 - `app.js` : chargement des données, filtres par thématique/mot-clé et checklist interactive (sauvegardée dans le navigateur).
 - `data/sujets.json` : **le seul fichier à modifier** pour mettre à jour les thématiques, les axes, les pistes de sujets, les liens ou la checklist.
 
-## Comment mettre à jour le contenu sans coder ?
+## Comment mettre à jour le contenu sans coder ?
 
 1. Ouvre le fichier `data/sujets.json` directement sur GitHub.
 2. Clique sur l’icône **crayon** (*Edit this file*) en haut à droite.
 3. Modifie un texte, ajoute un sujet en copiant-collant un bloc existant, ou mets à jour un lien.
 4. Clique sur **Commit changes** pour enregistrer.
 
-## Comment héberger le site gratuitement sur GitHub Pages ?
+## Comment héberger le site gratuitement sur GitHub Pages ?
 
 1. Va dans **Settings** (Paramètres) du dépôt GitHub.
 2. Dans le menu de gauche, clique sur **Pages**.
