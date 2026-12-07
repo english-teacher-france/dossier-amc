@@ -307,6 +307,10 @@ body {
 }
 
 /* Filters */
+.level-filter {
+  margin-bottom: 14px;
+}
+
 .filters {
   display: flex;
   flex-wrap: wrap;
