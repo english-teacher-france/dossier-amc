@@ -155,7 +155,7 @@ function renderSubjects() {
         <div class="theme-block">
           <div class="theme-header">
             <span class="badge badge-level">${escapeHtml(levelLabel)}</span>
-            <h3>Thématique ${theme.numero} — « ${escapeHtml(theme.titre)} »</h3>
+            <h3>Thématique ${theme.numero} — «\u00A0${escapeHtml(theme.titre)}\u00A0»</h3>
             <p>${escapeHtml(theme.description)}</p>
           </div>
           ${axesHtml}
@@ -166,7 +166,7 @@ function renderSubjects() {
 
   container.innerHTML =
     html ||
-    `<p>Aucun sujet ne correspond à « ${escapeHtml(searchQuery)} ». Essaie un autre mot-clé ou réinitialise le filtre.</p>`;
+    `<p>Aucun sujet ne correspond à «\u00A0${escapeHtml(searchQuery)}\u00A0». Essaie un autre mot-clé ou réinitialise le filtre.</p>`;
 }
 
 function getSavedChecklist() {
