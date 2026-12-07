@@ -1,6 +1,7 @@
 const STORAGE_KEY = "amc_dossier_checklist_v1";
 
 let appData = null;
+let activeLevel = "all";
 let activeTheme = "all";
 let searchQuery = "";
 
@@ -71,15 +72,27 @@ function renderSiteMeta() {
   document.getElementById("updated-at").textContent = appData.site.updatedAt;
 }
 
+function formatLevelLabel(niveau) {
+  return niveau === "premiere" ? "Première" : "Terminale";
+}
+
 function renderThemeTabs() {
   const tabsContainer = document.getElementById("theme-tabs");
-  appData.thematiques.forEach((theme) => {
+  tabsContainer.innerHTML =
+    '<button class="tab active" data-theme="all" role="tab" aria-selected="true">Toutes les thématiques</button>';
+
+  const themesForLevel = appData.thematiques.filter(
+    (t) => activeLevel === "all" || t.niveau === activeLevel
+  );
+
+  themesForLevel.forEach((theme) => {
     const btn = document.createElement("button");
     btn.className = "tab";
     btn.dataset.theme = theme.id;
     btn.setAttribute("role", "tab");
     btn.setAttribute("aria-selected", "false");
-    btn.textContent = `Thématique ${theme.numero} : ${theme.titre}`;
+    const prefix = activeLevel === "all" ? `${formatLevelLabel(theme.niveau)} • ` : "";
+    btn.textContent = `${prefix}Thématique ${theme.numero} : ${theme.titre}`;
     tabsContainer.appendChild(btn);
   });
 }
@@ -90,7 +103,9 @@ function renderSubjects() {
   let html = "";
 
   const filteredThemes = appData.thematiques.filter(
-    (t) => activeTheme === "all" || t.id === activeTheme
+    (t) =>
+      (activeLevel === "all" || t.niveau === activeLevel) &&
+      (activeTheme === "all" || t.id === activeTheme)
   );
 
   filteredThemes.forEach((theme) => {
@@ -135,9 +150,11 @@ function renderSubjects() {
     });
 
     if (axesHtml) {
+      const levelLabel = formatLevelLabel(theme.niveau);
       html += `
         <div class="theme-block">
           <div class="theme-header">
+            <span class="badge badge-level">${escapeHtml(levelLabel)}</span>
             <h3>Thématique ${theme.numero} — « ${escapeHtml(theme.titre)} »</h3>
             <p>${escapeHtml(theme.description)}</p>
           </div>
@@ -194,11 +211,28 @@ function updateChecklistCount() {
 }
 
 function bindEvents() {
+  document.getElementById("level-tabs").addEventListener("click", (e) => {
+    const btn = e.target.closest(".tab");
+    if (!btn) return;
+
+    document.querySelectorAll("#level-tabs .tab").forEach((t) => {
+      t.classList.remove("active");
+      t.setAttribute("aria-selected", "false");
+    });
+    btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
+
+    activeLevel = btn.dataset.level;
+    activeTheme = "all";
+    renderThemeTabs();
+    renderSubjects();
+  });
+
   document.getElementById("theme-tabs").addEventListener("click", (e) => {
     const btn = e.target.closest(".tab");
     if (!btn) return;
 
-    document.querySelectorAll(".tab").forEach((t) => {
+    document.querySelectorAll("#theme-tabs .tab").forEach((t) => {
       t.classList.remove("active");
       t.setAttribute("aria-selected", "false");
     });
