@@ -1,12 +1,197 @@
 {
   "site": {
-    "title": "Mon Dossier AMC — Terminale",
+    "title": "Mon Dossier AMC — Première & Terminale",
     "subtitle": "Trouver un bon sujet d’actualité, le relier au programme et préparer son dossier personnel en Anglais, monde contemporain.",
-    "updatedAt": "3 décembre 2026"
+    "updatedAt": "7 décembre 2026"
   },
   "thematiques": [
     {
+      "id": "savoirs-creation-innovation",
+      "niveau": "premiere",
+      "numero": 1,
+      "titre": "Savoirs, création, innovation",
+      "description": "Explorer comment les sociétés anglophones produisent, diffusent et transforment les savoirs, ainsi que les promesses et défis des avancées scientifiques, techniques et technologiques.",
+      "axes": [
+        {
+          "id": "production-circulation-savoirs",
+          "numero": 1,
+          "titre": "Production et circulation des savoirs",
+          "enClair": "Comment les savoirs sont-ils produits, validés et partagés dans le monde anglophone, entre institutions scolaires et universitaires, entreprises, recherche et initiatives informelles ou citoyennes ?",
+          "sujets": [
+            {
+              "pays": "États-Unis",
+              "theme": "Universités et recherche",
+              "question": "How do funding cuts or political debates affect academic freedom and scientific research in US universities?",
+              "conseil": "Appuie-toi sur des exemples précis d’universités ou de programmes de recherche plutôt que de généraliser."
+            },
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Éducation et numérique",
+              "question": "Should UK schools restrict smartphones and AI tools, or integrate them into learning?",
+              "conseil": "Compare les recommandations officielles et les retours d’établissements scolaires."
+            },
+            {
+              "pays": "Inde",
+              "theme": "Accès au savoir et numérique",
+              "question": "Can online education platforms bridge the gap between urban and rural schools in India?",
+              "conseil": "Examine à la fois l’accès aux équipements, la qualité des contenus et la question des langues."
+            },
+            {
+              "pays": "Canada",
+              "theme": "Savoirs autochtones et science",
+              "question": "How can Indigenous traditional knowledge complement modern environmental science in Canada?",
+              "conseil": "Cherche des projets concrets de gestion des forêts, de l’eau ou de la biodiversité."
+            }
+          ]
+        },
+        {
+          "id": "sciences-techniques-promesses-defis",
+          "numero": 2,
+          "titre": "Sciences et techniques, promesses et défis",
+          "enClair": "Comment le monde anglophone s’empare-t-il des innovations scientifiques et technologiques (IA, énergie, santé, transport, habitat) face aux enjeux économiques, environnementaux et éthiques ?",
+          "sujets": [
+            {
+              "pays": "Royaume-Uni",
+              "theme": "IA et régulation",
+              "question": "How should the UK regulate AI-generated content while encouraging technological innovation?",
+              "conseil": "Distingue les enjeux de sécurité, de droit d’auteur et de compétitivité économique.",
+              "lien": "https://www.afp.com/en/world-ai-tipping-point-uk-pm-warns",
+              "lienLabel": "AFP — UK PM warns on AI"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Énergie et centres de données",
+              "question": "Can the US expand artificial intelligence infrastructure without jeopardizing its climate goals?",
+              "conseil": "Mets en regard la consommation électrique des data centers et les investissements dans les énergies bas-carbone."
+            },
+            {
+              "pays": "Australie",
+              "theme": "Innovation et transition énergétique",
+              "question": "How are renewable energy technologies transforming remote communities in Australia?",
+              "conseil": "La presse spécialisée suit le déploiement des grands projets éoliens et solaires.",
+              "lien": "https://reneweconomy.com.au/",
+              "lienLabel": "Renew Economy"
+            },
+            {
+              "pays": "Irlande",
+              "theme": "Tech et société",
+              "question": "What are the benefits and risks of Ireland’s dependence on multinational tech companies?",
+              "conseil": "Étudie l’emploi, la fiscalité, le logement ou la régulation européenne des données."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "representations",
+      "niveau": "premiere",
+      "numero": 2,
+      "titre": "Représentations",
+      "description": "Étudier la notion de représentation dans ses dimensions politique (participation citoyenne), médiatique (informer et s’informer) et culturelle ou esthétique (se représenter et représenter le monde).",
+      "axes": [
+        {
+          "id": "faire-entendre-sa-voix",
+          "numero": 1,
+          "titre": "Faire entendre sa voix : représentation et participation",
+          "enClair": "Comment les citoyens sont-ils représentés dans les institutions des pays anglophones, et par quels moyens (vote, pétitions, mouvements sociaux, justice) cherchent-ils à participer à la vie publique ?",
+          "sujets": [
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Système électoral et participation",
+              "question": "Does the UK’s First-Past-the-Post voting system still ensure fair political representation?",
+              "conseil": "Compare les résultats en voix et en sièges lors des dernières élections britanniques.",
+              "lien": "https://www.parliament.uk/business/commons/",
+              "lienLabel": "UK Parliament"
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Mobilisation des jeunes",
+              "question": "How do young Americans use digital platforms and local activism to influence political debates?",
+              "conseil": "Choisis un thème précis (climat, éducation, droits civiques) et mesure l’impact réel sur le vote."
+            },
+            {
+              "pays": "Nouvelle-Zélande",
+              "theme": "Représentation des peuples autochtones",
+              "question": "How do Māori seats and treaty debates shape political representation in New Zealand?",
+              "conseil": "Appuie-toi sur des sources néo-zélandaises pour expliquer le rôle du traité de Waitangi."
+            },
+            {
+              "pays": "Afrique du Sud",
+              "theme": "Démocratie et participation",
+              "question": "Why has voter turnout declined among young South Africans, and how are civil society groups responding?",
+              "conseil": "Relie la participation électorale aux enjeux d’emploi, de services publics et de confiance."
+            }
+          ]
+        },
+        {
+          "id": "informer-et-sinformer",
+          "numero": 2,
+          "titre": "Informer et s’informer",
+          "enClair": "Comment les médias anglophones couvrent-ils l’actualité, et comment les citoyens s’informent-ils face à la polarisation, aux réseaux sociaux et à la désinformation ?",
+          "sujets": [
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Service public de l’audiovisuel",
+              "question": "Can the BBC remain a trusted, impartial news source in an era of polarized media?",
+              "conseil": "Analyse le financement, les critiques politiques et le rôle de la BBC auprès des jeunes."
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Déserts médiatiques locaux",
+              "question": "How does the decline of local newspapers affect democracy and civic life in the United States?",
+              "conseil": "Montre les conséquences concrètes sur le suivi des élections locales et des conseils municipaux."
+            },
+            {
+              "pays": "Canada",
+              "theme": "Plateformes numériques et presse",
+              "question": "Has Canada’s Online News Act helped or hurt access to reliable journalism?",
+              "conseil": "Examine les tensions entre médias traditionnels, plateformes et public."
+            },
+            {
+              "pays": "Australie",
+              "theme": "Réseaux sociaux et jeunes",
+              "question": "Can age restrictions on social media protect young Australians without limiting their access to information?",
+              "conseil": "Compare les arguments de protection de la santé mentale et ceux de liberté d’information."
+            }
+          ]
+        },
+        {
+          "id": "representer-le-monde",
+          "numero": 3,
+          "titre": "Représenter le monde et se représenter",
+          "enClair": "Comment les sociétés, les villes, les communautés et les artistes du monde anglophone se représentent-ils à travers les arts, le cinéma, la photographie, l’architecture ou les grands événements ?",
+          "sujets": [
+            {
+              "pays": "Royaume-Uni",
+              "theme": "Musées et mémoire",
+              "question": "How are British museums rethinking the representation of colonial history in their collections?",
+              "conseil": "Appuie-toi sur un exemple précis d’exposition ou de débat sur la restitution."
+            },
+            {
+              "pays": "États-Unis",
+              "theme": "Cinéma et diversité",
+              "question": "To what extent has Hollywood’s representation of minorities changed over the past decade?",
+              "conseil": "Distingue la visibilité à l’écran, les postes de réalisation et la réception critique."
+            },
+            {
+              "pays": "Inde",
+              "theme": "Villes et cinéma",
+              "question": "How does contemporary Indian cinema portray the rapid transformation of megacities like Mumbai or Delhi?",
+              "conseil": "Choisis un ou deux films récents pour analyser les contrastes sociaux et urbains."
+            },
+            {
+              "pays": "Irlande",
+              "theme": "Identité et culture contemporaine",
+              "question": "How do contemporary Irish writers and artists represent a changing, multicultural Ireland?",
+              "conseil": "Relie l’évolution culturelle aux transformations économiques et sociales récentes."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "faire-societe",
+      "niveau": "terminale",
       "numero": 1,
       "titre": "Faire société",
       "description": "Examiner comment des sociétés diverses construisent du commun, organisent les libertés et font face aux inégalités. Les expériences et les politiques varient d’un pays anglophone à l’autre.",
@@ -125,6 +310,7 @@
     },
     {
       "id": "environnements-mutation",
+      "niveau": "terminale",
       "numero": 2,
       "titre": "Environnements en mutation",
       "description": "Mettre en regard les territoires, les ressources, les villes et les réponses aux changements environnementaux, en étudiant les choix collectifs et leurs conséquences sociales.",
@@ -245,6 +431,7 @@
     },
     {
       "id": "relation-au-monde",
+      "niveau": "terminale",
       "numero": 3,
       "titre": "Relation au monde",
       "description": "Étudier la place des pays anglophones dans les relations internationales : un réseau de pays aux intérêts parfois convergents, parfois concurrents.",
@@ -370,7 +557,7 @@
     {
       "id": "lien-amc",
       "titre": "Lien AMC",
-      "texte": "Puis-je nommer un pays ou un enjeu du monde anglophone et l’un des neuf axes officiels concernés ?"
+      "texte": "Puis-je nommer un pays ou un enjeu du monde anglophone et l’un des axes officiels du programme (Première ou Terminale) concernés ?"
     },
     {
       "id": "sujet-precis",
