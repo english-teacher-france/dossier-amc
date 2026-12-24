@@ -571,3 +571,71 @@ body {
     width: 100%;
   }
 }
+
+/* Accessibilité, sources et exploration */
+section[id] { scroll-margin-top: 80px; }
+.skip-link {
+  position: fixed; top: 8px; left: 8px; z-index: 100; transform: translateY(-160%);
+  padding: 10px 14px; border-radius: 8px; background: var(--text); color: var(--surface);
+  font-weight: 700; text-decoration: none;
+}
+.skip-link:focus { transform: translateY(0); }
+:focus-visible { outline: 3px solid #e87936; outline-offset: 3px; }
+.badge-level { margin-bottom: 8px; letter-spacing: .035em; }
+.badge-level-premiere { color: #7c2d12; background: #ffedd5; }
+.badge-level-terminale { color: #1e3a8a; background: #dbeafe; }
+.results-toolbar { display:flex; align-items:center; justify-content:space-between; gap:14px; margin:0 0 18px; }
+.results-count { margin:0; color:var(--muted); font-weight:700; }
+.theme-block { padding:18px 20px 2px; margin:0 0 16px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); }
+.theme-header { display:grid; grid-template-columns:auto 1fr; align-items:center; column-gap:10px; cursor:pointer; list-style:none; }
+.theme-header::-webkit-details-marker { display:none; }
+.theme-header::after { content:"＋"; grid-column:2; grid-row:1; justify-self:end; color:var(--primary); font-size:1.15rem; font-weight:700; }
+.theme-block[open] > .theme-header::after { content:"−"; }
+.theme-heading { padding-right:24px; font-size:1.22rem; font-weight:750; }
+.theme-description { grid-column:1 / -1; margin:8px 26px 16px 0; color:var(--muted); }
+.theme-block:not([open]) { padding-bottom:16px; }
+.theme-block .axe-block { box-shadow:none; background:var(--surface-alt); }
+.sujet-card { background:var(--surface); }
+.sujet-source { display:flex; flex-direction:column; gap:2px; margin-top:auto; }
+.sujet-link { margin-top:0; }
+.consultation-date { color:var(--muted); font-size:.78rem; }
+.source-list { gap:0; border-top:1px solid var(--border); }
+.source-entry { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; padding:12px 2px; border-bottom:1px solid var(--border); }
+.source-entry a { color:var(--primary); font-weight:700; text-decoration:none; }
+.source-entry a:hover { text-decoration:underline; }
+.source-type { margin-left:auto; color:var(--muted); font-size:.88rem; }
+.source-tip { margin-top:20px; }
+.examples-heading { margin:28px 0 12px; font-size:1.2rem; }
+.examples-list { display:grid; gap:10px; }
+.example-row { display:grid; grid-template-columns:100px 1fr 26px 120px 1.2fr; align-items:center; gap:12px; padding:14px 16px; background:var(--surface); border:1px solid var(--border); border-radius:10px; }
+.example-row strong { color:var(--primary-dark); font-size:.83rem; text-transform:uppercase; letter-spacing:.045em; }
+.example-row span:not(.example-arrow) { color:var(--muted); }
+.example-arrow { color:var(--primary); font-size:1.2rem; font-weight:800; }
+.faq-list { display:grid; gap:10px; }
+.faq-item { padding:16px 18px; background:var(--surface); border:1px solid var(--border); border-radius:10px; }
+.faq-item summary { cursor:pointer; font-weight:700; }
+.faq-item p { margin:10px 0 0; color:var(--muted); }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme:dark;
+    --bg:#111820; --surface:#19232d; --surface-alt:#202d38; --text:#e7edf2; --muted:#b1bec8;
+    --primary:#8db9ff; --primary-dark:#b2d0ff; --primary-soft:#263b54; --border:#34424e;
+    --good-bg:#173728; --good-text:#9be0b3; --bad-bg:#452525; --bad-text:#ffc0b7;
+    --shadow:0 2px 12px rgba(0,0,0,.18);
+  }
+  .topbar { background:rgba(17,24,32,.94); }
+  .hero { background:linear-gradient(135deg,#1b2d40 0%,var(--bg) 100%); }
+  .hero-tag,.tip-box { background:#263b54; color:#c6dcff; }
+  .sujet-card { background:var(--surface); }
+  .badge-level-premiere { color:#ffd3a5; background:#50351f; }
+  .badge-level-terminale { color:#c5d9ff; background:#273e5a; }
+  .check-item.done { background:#173728; border-color:#286345; }
+}
+
+@media (max-width:700px) {
+  .example-row { grid-template-columns:1fr; gap:4px; }
+  .example-arrow { transform:rotate(90deg); justify-self:start; }
+  .source-type { margin-left:0; }
+  .results-toolbar { align-items:flex-start; flex-direction:column; }
+}
