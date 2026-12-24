@@ -4,6 +4,7 @@ let appData = null;
 let activeLevel = "all";
 let activeTheme = "all";
 let searchQuery = "";
+let searchTimer = null;
 
 async function init() {
   initScrollSpy();
@@ -19,11 +20,14 @@ async function init() {
     renderThemeTabs();
     renderSubjects();
     renderChecklist();
+    renderSources();
     bindEvents();
   } catch (error) {
     console.error(error);
-    document.getElementById("subjects-container").innerHTML =
-      "<p>Erreur lors du chargement des sujets. Vérifie que <code>data/sujets.json</code> est bien présent.</p>";
+    const message = document.getElementById("subjects-container");
+    message.innerHTML = "<p>Impossible de charger les sujets. Vérifie ta connexion et la présence de <code>data/sujets.json</code>, puis actualise la page.</p>";
+    const count = document.getElementById("results-count");
+    if (count) count.textContent = "Les résultats ne sont pas disponibles.";
   }
 }
 
@@ -99,8 +103,9 @@ function renderThemeTabs() {
 
 function renderSubjects() {
   const container = document.getElementById("subjects-container");
-  const query = searchQuery.trim().toLowerCase();
+  const query = normalizeText(searchQuery.trim());
   let html = "";
+  let resultCount = 0;
 
   const filteredThemes = appData.thematiques.filter(
     (t) =>
@@ -114,11 +119,12 @@ function renderSubjects() {
     theme.axes.forEach((axe) => {
       const matchingSujets = axe.sujets.filter((s) => {
         if (!query) return true;
-        const haystack = `${s.pays} ${s.theme} ${s.question} ${s.conseil} ${axe.titre}`.toLowerCase();
+        const haystack = normalizeText(`${s.pays} ${s.theme} ${s.question} ${s.conseil} ${axe.titre} ${theme.titre}`);
         return haystack.includes(query);
       });
 
       if (matchingSujets.length === 0) return;
+      resultCount += matchingSujets.length;
 
       const sujetsCards = matchingSujets
         .map(
@@ -132,7 +138,7 @@ function renderSubjects() {
             <p class="sujet-conseil">${escapeHtml(s.conseil)}</p>
             ${
               s.lien
-                ? `<a class="sujet-link" href="${escapeHtml(s.lien)}" target="_blank" rel="noopener noreferrer">Source : ${escapeHtml(s.lienLabel || "Voir l’article")} ↗</a>`
+                ? `<div class="sujet-source"><a class="sujet-link" href="${escapeHtml(s.lien)}" target="_blank" rel="noopener noreferrer">Source : ${escapeHtml(s.lienLabel || "Voir l’article")} ↗</a>${s.dateConsultation ? `<span class="consultation-date">Consulté le ${escapeHtml(s.dateConsultation)}</span>` : ""}</div>`
                 : ""
             }
           </article>
@@ -152,14 +158,14 @@ function renderSubjects() {
     if (axesHtml) {
       const levelLabel = formatLevelLabel(theme.niveau);
       html += `
-        <div class="theme-block">
-          <div class="theme-header">
-            <span class="badge badge-level">${escapeHtml(levelLabel)}</span>
-            <h3>Thématique ${theme.numero} — «\u00A0${escapeHtml(theme.titre)}\u00A0»</h3>
-            <p>${escapeHtml(theme.description)}</p>
-          </div>
+        <details class="theme-block">
+          <summary class="theme-header">
+            <span class="badge badge-level ${theme.niveau === "premiere" ? "badge-level-premiere" : "badge-level-terminale"}">${escapeHtml(levelLabel)}</span>
+            <span class="theme-heading">Thématique ${theme.numero} — «\u00A0${escapeHtml(theme.titre)}\u00A0»</span>
+            <span class="theme-description">${escapeHtml(theme.description)}</span>
+          </summary>
           ${axesHtml}
-        </div>
+        </details>
       `;
     }
   });
@@ -167,6 +173,20 @@ function renderSubjects() {
   container.innerHTML =
     html ||
     `<p>Aucun sujet ne correspond à «\u00A0${escapeHtml(searchQuery)}\u00A0». Essaie un autre mot-clé ou réinitialise le filtre.</p>`;
+  const counter = document.getElementById("results-count");
+  if (counter) counter.textContent = `${resultCount} ${resultCount === 1 ? "piste" : "pistes"} affichée${resultCount === 1 ? "" : "s"}`;
+}
+
+function normalizeText(value) {
+  return String(value).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("fr");
+}
+
+function renderSources() {
+  const container = document.getElementById("sources-container");
+  const sources = appData.sources || [];
+  container.innerHTML = sources.length
+    ? sources.map((source) => `<div class="source-entry"><a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.nom)} ↗</a><span class="source-zone">${escapeHtml(source.zone)}</span><span class="source-type">${escapeHtml(source.type)}</span></div>`).join("")
+    : "<p>Aucune source recommandée n’est renseignée.</p>";
 }
 
 function getSavedChecklist() {
@@ -178,7 +198,11 @@ function getSavedChecklist() {
 }
 
 function saveChecklist(state) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (error) {
+    console.warn("La checklist ne peut pas être enregistrée dans ce navigateur.", error);
+  }
 }
 
 function renderChecklist() {
@@ -244,7 +268,26 @@ function bindEvents() {
   });
 
   document.getElementById("search-input").addEventListener("input", (e) => {
-    searchQuery = e.target.value;
+    const value = e.target.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => {
+      searchQuery = value;
+      renderSubjects();
+    }, 150);
+  });
+
+  document.getElementById("reset-filters").addEventListener("click", () => {
+    activeLevel = "all";
+    activeTheme = "all";
+    searchQuery = "";
+    clearTimeout(searchTimer);
+    document.getElementById("search-input").value = "";
+    document.querySelectorAll("#level-tabs .tab").forEach((tab) => {
+      const active = tab.dataset.level === "all";
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+    renderThemeTabs();
     renderSubjects();
   });
 
@@ -259,7 +302,11 @@ function bindEvents() {
   });
 
   document.getElementById("reset-checklist").addEventListener("click", () => {
-    localStorage.removeItem(STORAGE_KEY);
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch (error) {
+      console.warn("La checklist ne peut pas être effacée dans ce navigateur.", error);
+    }
     renderChecklist();
   });
 }

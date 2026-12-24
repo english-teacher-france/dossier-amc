@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="#accueil" class="brand">
@@ -25,12 +26,13 @@
         <a href="#problematique">Problématique</a>
         <a href="#checklist">Checklist</a>
         <a href="#sources">Sources</a>
+        <a href="#faq">FAQ</a>
         <a href="#composition">Composition</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- Hero -->
     <section id="accueil" class="hero">
       <div class="container">
@@ -103,7 +105,11 @@
           </div>
         </div>
 
-        <div id="subjects-container" class="subjects-container">
+        <div class="results-toolbar">
+          <p id="results-count" class="results-count" aria-live="polite">Chargement des résultats…</p>
+          <button id="reset-filters" class="btn btn-secondary" type="button">Réinitialiser les filtres</button>
+        </div>
+        <div id="subjects-container" class="subjects-container" aria-live="polite" aria-atomic="false">
           <p class="loading">Chargement des pistes de sujets...</p>
         </div>
       </div>
@@ -128,6 +134,12 @@
           </div>
         </div>
 
+        <h3 class="examples-heading">Du fait brut à la question discutable</h3>
+        <div class="examples-list">
+          <article class="example-row"><strong>Fait brut</strong><span>Le Royaume-Uni débat de la régulation des contenus générés par l’IA.</span><span class="example-arrow" aria-hidden="true">→</span><strong>Problématique</strong><span>How can the UK regulate AI-generated content while protecting freedom of expression?</span></article>
+          <article class="example-row"><strong>Fait brut</strong><span>Les loyers et le coût du logement augmentent dans plusieurs villes canadiennes.</span><span class="example-arrow" aria-hidden="true">→</span><strong>Problématique</strong><span>Which policies can make housing more affordable in Canadian cities?</span></article>
+          <article class="example-row"><strong>Fait brut</strong><span>La pollution de l’air à Delhi dépasse régulièrement les seuils recommandés.</span><span class="example-arrow" aria-hidden="true">→</span><strong>Problématique</strong><span>Why is it so difficult to improve air quality in Delhi, and who should act?</span></article>
+        </div>
         <div class="grid-4">
           <div class="mini-card">
             <h3>Un lieu</h3>
@@ -173,26 +185,25 @@
     <section id="sources" class="section">
       <div class="container">
         <h2>Où chercher et comment vérifier&nbsp;?</h2>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Privilégier des sources fiables en anglais</h3>
-            <p>
-              Médias reconnus :
-              <a class="sujet-link" href="https://www.reuters.com/" target="_blank" rel="noopener noreferrer">Reuters</a> (International),
-              <a class="sujet-link" href="https://www.bbc.com/news" target="_blank" rel="noopener noreferrer">BBC News</a> (UK),
-              <a class="sujet-link" href="https://www.cbc.ca/news" target="_blank" rel="noopener noreferrer">CBC News</a> (Canada),
-              <a class="sujet-link" href="https://www.abc.net.au/news" target="_blank" rel="noopener noreferrer">ABC News</a> (Australie),
-              <a class="sujet-link" href="https://www.npr.org/" target="_blank" rel="noopener noreferrer">NPR</a> (US).
-              Sites institutionnels :
-              <a class="sujet-link" href="https://www.parliament.uk/" target="_blank" rel="noopener noreferrer">UK Parliament</a>,
-              <a class="sujet-link" href="https://www.congress.gov/" target="_blank" rel="noopener noreferrer">US Congress</a>,
-              <a class="sujet-link" href="https://www.statcan.gc.ca/" target="_blank" rel="noopener noreferrer">StatCan</a>.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Construire un dossier équilibré</h3>
-            <p>Garde une petite sélection complémentaire : un article de presse, une source institutionnelle ou statistique, et si possible le point de vue d’une personne ou d’un groupe directement concerné.</p>
-          </div>
+        <p class="section-lead">Des points de départ en anglais, à compléter et à croiser selon ta problématique.</p>
+        <div id="sources-container" class="source-list" aria-live="polite">
+          <p class="loading">Chargement des sources recommandées…</p>
+        </div>
+        <div class="tip-box source-tip">
+          <strong>Construire un dossier équilibré :</strong> garde une petite sélection complémentaire : un article de presse, une source institutionnelle ou statistique, et si possible le point de vue d’une personne ou d’un groupe directement concerné.
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <h2>Foire aux questions / Erreurs fréquentes</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>Mon dossier raconte-t-il seulement l’actualité ?</summary><p>Évite le dossier descriptif : organise les faits autour d’une question, compare des points de vue et explique les causes, les effets ou les limites des réponses étudiées.</p></details>
+          <details class="faq-item"><summary>Mon sujet est-il assez ancré dans le monde anglophone ?</summary><p>Choisis un pays ou une société anglophone comme terrain principal. Un enjeu mondial peut convenir s’il est traité à travers des acteurs, des sources et des exemples anglophones précis.</p></details>
+          <details class="faq-item"><summary>Puis-je reprendre des articles tels quels ?</summary><p>Non : les articles servent de sources, pas de texte à copier-coller. Reformule, cite précisément les documents, confronte plusieurs sources et distingue les faits de ton analyse.</p></details>
+          <details class="faq-item"><summary>Comment éviter une problématique trop vaste ?</summary><p>Délimite un lieu, une période et un enjeu, puis formule une question ouverte qui appelle une réponse nuancée plutôt qu’un simple oui ou non.</p></details>
         </div>
       </div>
     </section>
@@ -232,5 +243,6 @@
   </footer>
 
   <script src="app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8607d2a720d14b038279025b2b5a82e5","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
