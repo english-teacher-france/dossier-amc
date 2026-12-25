@@ -599,5 +599,55 @@
       "titre": "Sources traçables",
       "texte": "Ai-je noté auteur, titre, média/organisme, date et lien, et distingué les faits, les commentaires et les opinions\u00A0?"
     }
+  ],
+  "sources": [
+    {
+      "nom": "Reuters",
+      "url": "https://www.reuters.com/world/",
+      "zone": "International",
+      "type": "Média anglophone"
+    },
+    {
+      "nom": "BBC News",
+      "url": "https://www.bbc.com/news",
+      "zone": "Royaume-Uni et international",
+      "type": "Média anglophone"
+    },
+    {
+      "nom": "CBC News",
+      "url": "https://www.cbc.ca/news",
+      "zone": "Canada",
+      "type": "Média anglophone"
+    },
+    {
+      "nom": "ABC News",
+      "url": "https://www.abc.net.au/news",
+      "zone": "Australie",
+      "type": "Média anglophone"
+    },
+    {
+      "nom": "NPR",
+      "url": "https://www.npr.org/",
+      "zone": "États-Unis",
+      "type": "Média anglophone"
+    },
+    {
+      "nom": "UK Parliament",
+      "url": "https://www.parliament.uk/",
+      "zone": "Royaume-Uni",
+      "type": "Source institutionnelle"
+    },
+    {
+      "nom": "US Congress",
+      "url": "https://www.congress.gov/",
+      "zone": "États-Unis",
+      "type": "Source institutionnelle"
+    },
+    {
+      "nom": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/",
+      "zone": "Canada",
+      "type": "Source statistique"
+    }
   ]
 }
